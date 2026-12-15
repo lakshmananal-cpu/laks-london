@@ -1,9 +1,12 @@
 import Link from 'next/link'
+import Logo from '@/components/Logo'
 
 export default function Nav() {
   return (
     <nav>
-      <Link href="/" className="nav-brand">Laks Alagappan</Link>
+      <Link href="/" className="nav-brand" aria-label="laks.london home">
+        <Logo size={28} />
+      </Link>
       <ul className="nav-links">
         <li><Link href="/#about">About</Link></li>
         <li className="nav-keep"><Link href="/blog">Blog</Link></li>

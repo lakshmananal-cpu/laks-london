@@ -8,6 +8,8 @@
   --border:   #E5E2DC;
   --navy:     #1E3A8A;
   --navy-lt:  #EEF2FF;
+  --brand-navy:    #1E3A8A;
+  --brand-saffron: #D9820B;
   --amber:    #B45309;
   --amber-lt: #FEF3C7;
   --green-lt: #ECFDF5;
@@ -46,11 +48,21 @@ nav {
   justify-content: space-between;
 }
 .nav-brand {
-  font-family: var(--serif);
-  font-size: 22px;
-  color: var(--ink);
-  letter-spacing: -0.01em;
+  display: inline-flex;
+  align-items: center;
+  color: var(--brand-navy);
 }
+.brand-lockup { display: inline-flex; align-items: center; gap: 10px; }
+.brand-word {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+  color: var(--brand-navy);
+  line-height: 1;
+}
+.brand-dot { color: var(--brand-saffron); }
+.footer-brand { display: inline-flex; align-items: center; gap: 8px; }
 .nav-links {
   display: flex;
   align-items: center;
