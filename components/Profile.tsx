@@ -1,8 +1,5 @@
 const stats = [
   { value: '25+', label: 'years in financial services technology' },
-  { value: '$8m+', label: 'annual engagement revenue led' },
-  { value: '70+', label: 'consultants led on one account' },
-  { value: '$0→$5m', label: 'Tier 1 bank account grown in three years' },
 ]
 
 const highlights = [

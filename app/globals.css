@@ -743,7 +743,8 @@ nav {
 }
 
 /* ── PROFILE ── */
-.pf-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 36px 0 36px; }
+.pf-stats { display: flex; flex-wrap: wrap; gap: 16px; margin: 36px 0 36px; }
+.pf-stats .pf-stat { width: 260px; }
 .pf-stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; }
 .pf-stat-value { font-family: var(--serif); font-size: 34px; line-height: 1; color: var(--brand-navy); }
 .pf-stat-label { font-size: 13.5px; color: var(--muted); line-height: 1.45; }
@@ -757,6 +758,5 @@ nav {
 .pf-years { font-size: 13px; font-weight: 600; color: var(--amber); }
 .pf-expertise { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--border); font-size: 15px; color: var(--ink); line-height: 1.7; }
 @media (max-width: 860px) {
-  .pf-stats { grid-template-columns: 1fr 1fr; }
   .pf-cols { grid-template-columns: 1fr; gap: 32px; }
 }
