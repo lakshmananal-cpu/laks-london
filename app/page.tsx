@@ -1,5 +1,6 @@
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
+import CapitalMarkets from '@/components/CapitalMarkets'
 
 export default function Home() {
   return (
@@ -8,8 +9,9 @@ export default function Home() {
 
       <div className="hero">
         <div className="hero-text">
+          <p className="hero-eyebrow" style={{ alignSelf: 'flex-start' }}>Laks Alagappan · London</p>
           <h1>From AI Products to Enterprise Transformation to Industry Impact.</h1>
-          <p className="hero-sub">Three lenses on the same question — how AI actually creates value: as a builder, inside the enterprise, and across the wider ecosystem.</p>
+          <p className="hero-sub">Three lenses on the same question — how AI actually creates value in financial services and capital markets: as a builder, inside the enterprise, and across the wider ecosystem.</p>
           <div className="hero-ctas">
             <a href="/blog" className="btn-navy">Read my writing →</a>
             <a href="#contact" className="btn-ghost">Get in touch</a>
@@ -22,7 +24,7 @@ export default function Home() {
         <div className="creds-inner">
           <div className="cred-item">
             <span className="cred-label">Current Role</span>
-            <span className="cred-value">VP, Technology · Genpact</span>
+            <span className="cred-value">VP &amp; Client Engagement Partner · Genpact</span>
           </div>
           <div className="cred-item">
             <span className="cred-label">Education</span>
@@ -30,7 +32,7 @@ export default function Home() {
           </div>
           <div className="cred-item">
             <span className="cred-label">Expertise</span>
-            <span className="cred-value" style={{ maxWidth: 420, display: 'inline-block' }}>Capital Markets · Reference Data Management (Instruments, Parties) · Technology Program Management &amp; Delivery · Account Governance &amp; Growth · Agentic AI</span>
+            <span className="cred-value" style={{ maxWidth: 420, display: 'inline-block' }}>Capital Markets · Reference Data Management (Instruments, Parties) · Technology Programme Management &amp; Delivery · Account Governance &amp; Growth · Agentic AI</span>
           </div>
           <div className="cred-item">
             <span className="cred-label">Certifications</span>
@@ -42,7 +44,7 @@ export default function Home() {
           </div>
           <div className="cred-item">
             <span className="cred-label">Readers</span>
-            <span className="cred-value">Executives & AI Practitioners</span>
+            <span className="cred-value">Executives, Capital Markets &amp; AI Practitioners</span>
           </div>
           <div className="cred-item">
             <span className="cred-label">Based</span>
@@ -60,7 +62,7 @@ export default function Home() {
           <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.75 }}>I&apos;m Laks Alagappan, an Executive MBA graduate from Bayes Business School, London, holder of the Data Strategy for Leaders credential from Imperial College Business School, and a member of the Forbes Technology Council.</p>
           <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.75 }}>With over 25 years of experience leading large-scale technology transformation programmes across global financial institutions, I specialise in enterprise AI, software engineering, and business-led technology transformation.</p>
           <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.75 }}>Alongside my corporate leadership experience, I have designed and built several AI-powered platforms and products, including Skillopedia and others listed below. These initiatives have given me hands-on experience in applying AI to solve real-world business challenges, from enterprise productivity and knowledge management to workflow automation and intelligent decision-making.</p>
-          <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.75 }}>I also write about technology, and innovation ecosystems. One of my recent articles, <a href="/blog/26-years-on-when-ecosystems-dont-just-support-innovation-they-compound-it" style={{ color: 'var(--navy)', borderBottom: '1px solid var(--navy)' }}>&ldquo;26 Years On: When Ecosystems Don&apos;t Just Support Growth—They Compound It&rdquo;</a>, explores the importance of professional ecosystems, mentorship, and lifelong learning in driving long-term impact.</p>
+          <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.75 }}>I also write about technology, and innovation ecosystems. One of my recent articles, <a href="/blog/26-years-on-when-ecosystems-dont-just-support-innovation-they-compound-it" style={{ color: 'var(--navy)', borderBottom: '1px solid var(--navy)' }}>&ldquo;26 Years On: When Ecosystems Don&apos;t Just Support Innovation — They Compound It&rdquo;</a>, explores the importance of professional ecosystems, mentorship, and lifelong learning in driving long-term impact.</p>
           <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.75 }}>My thought leadership focuses on the practical application of AI within large enterprises, particularly where technology, governance, engineering, and organisational transformation intersect.</p>
         </div>
 
@@ -76,6 +78,8 @@ export default function Home() {
           <a href="/blog" style={{ color: 'var(--navy)', borderBottom: '1px solid var(--navy)', fontSize: 15, fontWeight: 500 }}>Read the full posts on the blog →</a>
         </div>
       </div>
+
+      <CapitalMarkets />
 
       <div className="wrap" id="press">
         <div className="sec-label">In the Press</div>
@@ -154,7 +158,7 @@ export default function Home() {
             <span className="venture-tag">Portfolio Index</span>
             <div>
               <h3><a href="https://atlas-gamma-teal.vercel.app" target="_blank" rel="noopener" style={{ color: 'inherit', borderBottom: '1px solid var(--border)' }}>Atlas ↗</a></h3>
-              <p>An index of the full agentic portfolio — 30 platforms across six business divisions (Capital Markets & Investment Banking, Retail Banking, Insurance, Compliance & Financial Crime, Technology & Data, and Support Functions), with an interactive map of how it all fits into the wider financial-services ecosystem.</p>
+              <p>An index of the full agentic portfolio — 36 platforms across six business divisions (Capital Markets & Investment Banking, Retail Banking, Insurance, Compliance & Financial Crime, Technology & Data, and Support Functions), with an interactive map of how it all fits into the wider financial-services ecosystem.</p>
             </div>
           </div>
           <div className="venture">
@@ -204,7 +208,7 @@ export default function Home() {
 
           <div className="contact-left">
             <h3>Let&apos;s talk.</h3>
-            <p>I write regularly on enterprise AI, agentic systems, and where the technology is actually delivering value. If something I&apos;ve written resonates — or you want to talk collaboration, a speaking opportunity, or just compare notes — I&apos;d like to hear from you.</p>
+            <p>I write regularly on capital markets, enterprise AI and agentic systems, and where the technology is actually delivering value. If something I&apos;ve written resonates — or you want to talk collaboration, a speaking opportunity, or just compare notes — I&apos;d like to hear from you.</p>
             <div className="contact-channels">
               <a href="mailto:lakshmanan.al@gmail.com" className="channel-link">
                 <div className="channel-icon">✉</div>

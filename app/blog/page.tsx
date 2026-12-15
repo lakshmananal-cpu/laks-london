@@ -5,7 +5,7 @@ import { prisma } from '@/lib/db'
 
 export const metadata = {
   title: 'Blog · Laks Alagappan',
-  description: 'Writing on enterprise AI, agentic systems, and scaling technology — by Laks Alagappan.',
+  description: 'Writing on capital markets, enterprise AI, agentic systems and scaling technology, by Laks Alagappan.',
 }
 
 export const revalidate = 0

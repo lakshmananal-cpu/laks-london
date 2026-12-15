@@ -4,21 +4,21 @@ import './globals.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://laks.london'),
-  title: 'Laks Alagappan - AI Thought Leader',
+  title: 'Laks Alagappan · AI and Capital Markets',
   description:
-    "Laks Alagappan · VP of Technology at Genpact. Writing on AI, agentic systems, and scaling enterprise technology. Based in London.",
+    "Laks Alagappan · VP & Client Engagement Partner at Genpact. Writing on capital markets, enterprise AI and agentic systems. Based in London.",
   openGraph: {
-    title: 'Laks Alagappan - AI Thought Leader',
+    title: 'Laks Alagappan · AI and Capital Markets',
     description:
-      "Laks Alagappan · VP of Technology at Genpact. Writing on AI, agentic systems, and scaling enterprise technology. Based in London.",
+      "Laks Alagappan · VP & Client Engagement Partner at Genpact. Writing on capital markets, enterprise AI and agentic systems. Based in London.",
     url: 'https://laks.london',
     type: 'website',
   },
   twitter: {
     card: 'summary',
-    title: 'Laks Alagappan - AI Thought Leader',
+    title: 'Laks Alagappan · AI and Capital Markets',
     description:
-      "Laks Alagappan · VP of Technology at Genpact. Writing on AI, agentic systems, and scaling enterprise technology. Based in London.",
+      "Laks Alagappan · VP & Client Engagement Partner at Genpact. Writing on capital markets, enterprise AI and agentic systems. Based in London.",
   },
 }
 

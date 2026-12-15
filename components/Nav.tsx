@@ -9,6 +9,7 @@ export default function Nav() {
       </Link>
       <ul className="nav-links">
         <li><Link href="/#about">About</Link></li>
+        <li><Link href="/#capital-markets">Capital Markets</Link></li>
         <li className="nav-keep"><Link href="/blog">Blog</Link></li>
         <li><Link href="/#talks">Speaking</Link></li>
         <li><Link href="/#ventures">Building</Link></li>
