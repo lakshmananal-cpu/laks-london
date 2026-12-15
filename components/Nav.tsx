@@ -8,7 +8,7 @@ export default function Nav() {
         <Logo size={28} />
       </Link>
       <ul className="nav-links">
-        <li><Link href="/#about">About</Link></li>
+        <li><Link href="/#profile">About</Link></li>
         <li><Link href="/#capital-markets">Capital Markets</Link></li>
         <li className="nav-keep"><Link href="/blog">Blog</Link></li>
         <li><Link href="/#talks">Speaking</Link></li>

@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://laks.london'),
   title: 'Laks Alagappan · AI and Capital Markets',
   description:
-    "Laks Alagappan · VP & Client Engagement Partner at Genpact. Writing on capital markets, enterprise AI and agentic systems. Based in London.",
+    "Laks Alagappan · Capital markets technology and client leader with 25+ years in financial services. Writing on capital markets, enterprise AI and agentic systems. Based in London.",
   openGraph: {
     title: 'Laks Alagappan · AI and Capital Markets',
     description:
-      "Laks Alagappan · VP & Client Engagement Partner at Genpact. Writing on capital markets, enterprise AI and agentic systems. Based in London.",
+      "Laks Alagappan · Capital markets technology and client leader with 25+ years in financial services. Writing on capital markets, enterprise AI and agentic systems. Based in London.",
     url: 'https://laks.london',
     type: 'website',
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary',
     title: 'Laks Alagappan · AI and Capital Markets',
     description:
-      "Laks Alagappan · VP & Client Engagement Partner at Genpact. Writing on capital markets, enterprise AI and agentic systems. Based in London.",
+      "Laks Alagappan · Capital markets technology and client leader with 25+ years in financial services. Writing on capital markets, enterprise AI and agentic systems. Based in London.",
   },
 }
 

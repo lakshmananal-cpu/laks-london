@@ -1,6 +1,7 @@
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import CapitalMarkets from '@/components/CapitalMarkets'
+import Profile from '@/components/Profile'
 
 export default function Home() {
   return (
@@ -20,38 +21,7 @@ export default function Home() {
         <img src="/laks.jpg" alt="Laks Alagappan" className="hero-photo" />
       </div>
 
-      <div className="creds-bar">
-        <div className="creds-inner">
-          <div className="cred-item">
-            <span className="cred-label">Current Role</span>
-            <span className="cred-value">VP &amp; Client Engagement Partner · Genpact</span>
-          </div>
-          <div className="cred-item">
-            <span className="cred-label">Education</span>
-            <span className="cred-value">Bayes EMBA · Imperial College Data Strategy</span>
-          </div>
-          <div className="cred-item">
-            <span className="cred-label">Expertise</span>
-            <span className="cred-value" style={{ maxWidth: 420, display: 'inline-block' }}>Capital Markets · Reference Data Management (Instruments, Parties) · Technology Programme Management &amp; Delivery · Account Governance &amp; Growth · Agentic AI</span>
-          </div>
-          <div className="cred-item">
-            <span className="cred-label">Certifications</span>
-            <span className="cred-value">AWS · PMP · Six Sigma</span>
-          </div>
-          <div className="cred-item">
-            <span className="cred-label">Recognition</span>
-            <span className="cred-value">Forbes Technology Council</span>
-          </div>
-          <div className="cred-item">
-            <span className="cred-label">Readers</span>
-            <span className="cred-value">Executives, Capital Markets &amp; AI Practitioners</span>
-          </div>
-          <div className="cred-item">
-            <span className="cred-label">Based</span>
-            <span className="cred-value">London, UK</span>
-          </div>
-        </div>
-      </div>
+      <Profile />
 
       <div className="wrap" id="about">
         <div className="sec-label">About</div>

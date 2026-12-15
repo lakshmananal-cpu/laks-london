@@ -741,3 +741,22 @@ nav {
   .cm-grid, .cm-cal { grid-template-columns: 1fr; }
   .cm-principle { flex-direction: column; gap: 8px; }
 }
+
+/* ── PROFILE ── */
+.pf-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 36px 0 36px; }
+.pf-stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; }
+.pf-stat-value { font-family: var(--serif); font-size: 34px; line-height: 1; color: var(--brand-navy); }
+.pf-stat-label { font-size: 13.5px; color: var(--muted); line-height: 1.45; }
+.pf-highlights { list-style: none; display: flex; flex-direction: column; gap: 10px; max-width: 80ch; margin-bottom: 44px; }
+.pf-highlights li { position: relative; padding-left: 22px; font-size: 15.5px; color: var(--ink); line-height: 1.6; }
+.pf-highlights li::before { content: ''; position: absolute; left: 0; top: 9px; width: 8px; height: 8px; background: var(--brand-saffron); }
+.pf-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.pf-list { display: flex; flex-direction: column; gap: 12px; }
+.pf-row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; font-size: 14.5px; color: var(--ink); line-height: 1.5; }
+.pf-row strong { font-weight: 600; }
+.pf-years { font-size: 13px; font-weight: 600; color: var(--amber); }
+.pf-expertise { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--border); font-size: 15px; color: var(--ink); line-height: 1.7; }
+@media (max-width: 860px) {
+  .pf-stats { grid-template-columns: 1fr 1fr; }
+  .pf-cols { grid-template-columns: 1fr; gap: 32px; }
+}
